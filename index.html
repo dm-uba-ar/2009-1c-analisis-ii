@@ -1,0 +1,807 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=iso-8859-1">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 10">
+<meta name=Originator content="Microsoft Word 10">
+<link rel=File-List href="index_files/filelist.xml">
+<link rel=Edit-Time-Data href="index_files/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title>Análisis II - Análisis Matemático II - Matemática 3</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Juan Pablo</o:Author>
+  <o:Template>Normal</o:Template>
+  <o:LastAuthor>Juan Pablo</o:LastAuthor>
+  <o:Revision>115</o:Revision>
+  <o:TotalTime>563</o:TotalTime>
+  <o:Created>2009-03-12T19:21:00Z</o:Created>
+  <o:LastSaved>2009-08-21T00:03:00Z</o:LastSaved>
+  <o:Pages>1</o:Pages>
+  <o:Words>678</o:Words>
+  <o:Characters>3868</o:Characters>
+  <o:Company>Nosotros</o:Company>
+  <o:Lines>32</o:Lines>
+  <o:Paragraphs>9</o:Paragraphs>
+  <o:CharactersWithSpaces>4537</o:CharactersWithSpaces>
+  <o:Version>10.2625</o:Version>
+ </o:DocumentProperties>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:Compatibility>
+   <w:ApplyBreakingRules/>
+  </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+ </w:WordDocument>
+</xml><![endif]-->
+<style>
+<!--
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+h1
+	{mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:1;
+	font-size:24.0pt;
+	font-family:"Times New Roman";
+	font-weight:bold;}
+h2
+	{mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:2;
+	font-size:18.0pt;
+	font-family:"Times New Roman";
+	font-weight:bold;}
+h3
+	{mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:3;
+	font-size:13.5pt;
+	font-family:"Times New Roman";
+	font-weight:bold;}
+a:link, span.MsoHyperlink
+	{color:blue;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:blue;
+	text-decoration:underline;
+	text-underline:single;}
+p
+	{mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+span.SpellE
+	{mso-style-name:"";
+	mso-spl-e:yes;}
+span.GramE
+	{mso-style-name:"";
+	mso-gram-e:yes;}
+@page Section1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.25in 1.0in 1.25in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:507453065;
+	mso-list-template-ids:1254946806;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l1
+	{mso-list-id:591816024;
+	mso-list-template-ids:1287261370;}
+@list l1:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l1:level2
+	{mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1:level3
+	{mso-level-tab-stop:1.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1:level4
+	{mso-level-tab-stop:2.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1:level5
+	{mso-level-tab-stop:2.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1:level6
+	{mso-level-tab-stop:3.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1:level7
+	{mso-level-tab-stop:3.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1:level8
+	{mso-level-tab-stop:4.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1:level9
+	{mso-level-tab-stop:4.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l2
+	{mso-list-id:957951165;
+	mso-list-template-ids:114728236;}
+@list l2:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l2:level2
+	{mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l2:level3
+	{mso-level-tab-stop:1.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l2:level4
+	{mso-level-tab-stop:2.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l2:level5
+	{mso-level-tab-stop:2.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l2:level6
+	{mso-level-tab-stop:3.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l2:level7
+	{mso-level-tab-stop:3.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l2:level8
+	{mso-level-tab-stop:4.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l2:level9
+	{mso-level-tab-stop:4.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l3
+	{mso-list-id:1043485987;
+	mso-list-template-ids:-448368312;}
+@list l3:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l4
+	{mso-list-id:1452437691;
+	mso-list-template-ids:517909008;}
+@list l4:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l4:level2
+	{mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l4:level3
+	{mso-level-tab-stop:1.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l4:level4
+	{mso-level-tab-stop:2.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l4:level5
+	{mso-level-tab-stop:2.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l4:level6
+	{mso-level-tab-stop:3.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l4:level7
+	{mso-level-tab-stop:3.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l4:level8
+	{mso-level-tab-stop:4.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l4:level9
+	{mso-level-tab-stop:4.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l5
+	{mso-list-id:1764839360;
+	mso-list-template-ids:-2023075628;}
+@list l5:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l6
+	{mso-list-id:1931769970;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-627301748 -436277936 67698691 67698693 67698689 67698691 67698693 67698689 67698691 67698693;}
+@list l6:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0A8;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Symbol;
+	color:windowtext;}
+@list l6:level2
+	{mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l6:level3
+	{mso-level-tab-stop:1.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l6:level4
+	{mso-level-tab-stop:2.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l6:level5
+	{mso-level-tab-stop:2.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l6:level6
+	{mso-level-tab-stop:3.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l6:level7
+	{mso-level-tab-stop:3.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l6:level8
+	{mso-level-tab-stop:4.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l6:level9
+	{mso-level-tab-stop:4.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l7
+	{mso-list-id:2086104421;
+	mso-list-template-ids:-106639274;}
+@list l7:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l8
+	{mso-list-id:2126389438;
+	mso-list-template-ids:-1847839082;}
+@list l8:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l8:level2
+	{mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l8:level3
+	{mso-level-tab-stop:1.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l8:level4
+	{mso-level-tab-stop:2.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l8:level5
+	{mso-level-tab-stop:2.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l8:level6
+	{mso-level-tab-stop:3.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l8:level7
+	{mso-level-tab-stop:3.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l8:level8
+	{mso-level-tab-stop:4.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l8:level9
+	{mso-level-tab-stop:4.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Table Normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-parent:"";
+	mso-padding-alt:0in 5.4pt 0in 5.4pt;
+	mso-para-margin:0in;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="41986"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body bgcolor="#E7E7FF" lang=EN-US link=blue vlink=blue style='tab-interval:
+.5in'>
+
+<div class=Section1>
+
+<h1 align=center style='text-align:center'><span lang=ES-AR style='mso-ansi-language:
+ES-AR'>Análisis II - Análisis Matemático II - Matemática 3.<o:p></o:p></span></h1>
+
+<h2 align=center style='text-align:center'><span class=GramE>1er. <span
+class=SpellE>Cuatrimestre</span> 2009.</span></h2>
+
+<div class=MsoNormal align=center style='text-align:center'>
+
+<hr size=2 width="100%" align=center>
+
+</div>
+
+<p class=MsoNormal align=center style='text-align:center'><span class=SpellE><span
+style='font-size:24.0pt;color:red'>Novedades</span></span><span
+style='font-size:24.0pt;color:red'><o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:.5in;text-indent:-.25in;mso-list:l6 level1 lfo2;
+tab-stops:list .5in'><![if !supportLists]><span lang=ES-AR style='font-size:
+14.0pt;font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
+Symbol;mso-ansi-language:ES-AR'><span style='mso-list:Ignore'>¨<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+dir=LTR><b><span lang=ES-AR style='font-size:16.0pt;mso-ansi-language:ES-AR'>En
+el día de hoy fueron cerradas las actas de trabajos prácticos. Por favor verifiquen
+su condición en el sistema.</span></b></span><span lang=ES-AR style='font-size:
+14.0pt;mso-ansi-language:ES-AR'><o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:.5in;text-indent:-.25in;mso-list:l6 level1 lfo2;
+tab-stops:list .5in'><![if !supportLists]><span lang=ES-AR style='font-size:
+14.0pt;font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
+Symbol;mso-ansi-language:ES-AR'><span style='mso-list:Ignore'>¨<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+dir=LTR><b><span lang=ES-AR style='font-size:16.0pt;color:red;mso-ansi-language:
+ES-AR'>CONSEJO: </span></b></span><b><span lang=ES-AR style='font-size:16.0pt;
+mso-ansi-language:ES-AR'>No dejen pasar mucho tiempo para dar el final.</span></b><span
+lang=ES-AR style='font-size:16.0pt;mso-ansi-language:ES-AR'> <span
+style='color:red'>Suerte<span class=GramE>!!</span></span></span><span
+lang=ES-AR style='font-size:14.0pt;mso-ansi-language:ES-AR'><o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:.25in'><span lang=ES-AR style='font-size:
+14.0pt;mso-ansi-language:ES-AR'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='margin-left:.25in'><span lang=ES-AR style='font-size:
+14.0pt;mso-ansi-language:ES-AR'><span style='mso-spacerun:yes'> </span><o:p></o:p></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'>
+
+<hr size=2 width="100%" align=center>
+
+</div>
+
+<h3><span lang=ES-AR style='mso-ansi-language:ES-AR'>Información General<o:p></o:p></span></h3>
+
+<ul type=disc>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l8 level1 lfo5;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Materias correlativas: Análisis I -
+     Análisis Matemático I - Matemática 1. <o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l8 level1 lfo5;tab-stops:list .5in'><a
+     href="http://cms.dm.uba.ar/academico/lic/programas/Analisis_II_Analisis_Matematico_II_Matematica_3"><span
+     lang=ES-AR style='mso-ansi-language:ES-AR'>Programa de la Materia y
+     Bibliografía</span></a><span lang=ES-AR style='mso-ansi-language:ES-AR'>.<o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l8 level1 lfo5;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Se encuentra disponible un apunte teórico
+     de </span><a href="http://mate.dm.uba.ar/~wolanski/apunte%20curvas.pdf"><span
+     lang=ES-AR style='mso-ansi-language:ES-AR'>Curvas, Superficies e
+     Integrales.</span></a><span lang=ES-AR style='mso-ansi-language:ES-AR'><o:p></o:p></span></li>
+</ul>
+
+<div class=MsoNormal align=center style='text-align:center'>
+
+<hr size=2 width="100%" align=center>
+
+</div>
+
+<h3>Docentes, <span class=SpellE>Horarios</span> y <span class=SpellE>Aulas</span></h3>
+
+<div align=center>
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0 width="80%"
+ style='width:80.0%;mso-cellspacing:0in;mso-padding-alt:0in 0in 0in 0in'>
+ <tr style='mso-yfti-irow:0'>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Días</span></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Horario</span></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Docentes</span></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>Aula</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Pab</span>.</p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Práctica</span>
+  1</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>Lu-Mi</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>8-11</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=ES-AR
+  style='mso-ansi-language:ES-AR'><a
+  href="mailto:lgrippo@dc.uba.ar?subject=de%20la%20materia%20Analisis%20II">Luciano
+  Grippo</a> - <a
+  href="mailto:pschmid@dm.uba.ar?subject=de%20la%20materia%20Analisis%20II">Pablo
+  Schmidberg</a> - Alejandro Lugea<o:p></o:p></span></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>2 </p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>1</p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Teórica</span>
+  1</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>Lu-Mi</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>11-13</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><a
+  href="mailto:wolanski@dm.uba.ar?subject=de%20la%20materia%20Analisis%20II"><span
+  lang=ES-AR style='mso-ansi-language:ES-AR'>Noemí Wolanski</span></a><span
+  style='mso-ansi-language:ES-AR'> <span lang=ES-AR><o:p></o:p></span></span></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>2</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>1</p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3'>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Práctica</span>
+  2</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>Lu-Mi</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>14-17</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><a
+  name="_Hlk230262570"></a><a
+  href="mailto:jterra@dm.uba.ar?subject=de%20la%20materia%20Analisis%20II"><span
+  style='mso-bookmark:_Hlk230262570'><span lang=ES-AR style='mso-ansi-language:
+  ES-AR'>Joana Terra</span></span></a><span lang=ES-AR style='mso-ansi-language:
+  ES-AR'> - <a
+  href="mailto:gastonandresfreire@yahoo.com.ar?subject=de%20la%20materia%20Analisis%20II">Gastón
+  Freire</a><o:p></o:p></span></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>5</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>1</p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4'>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Teórica</span>
+  2</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>Lu-Mi</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>17-19</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><a
+  href="mailto:gacosta@dm.uba.ar?subject=de%20la%20materia%20Analisis%20II">Gabriel
+  Acosta</a></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>5 </p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>1</p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes'>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span class=SpellE>Práctica</span>
+  3</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>Lu-Mi</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>17-22</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=ES-AR
+  style='mso-ansi-language:ES-AR'><a
+  href="mailto:jpborg@dm.uba.ar?subject=de%20la%20materia%20analisis%20II">Juan
+  Pablo Borgna</a> - <a
+  href="mailto:lossilva@fullzero.com.ar?subject=de%20la%20materia%20Analisis%20II">Analía
+  Silva</a> - <a
+  href="mailto:juanrst@hotmail.com?subject=de%20la%20materia%20Analisis%20II">Juan
+  González</a> <o:p></o:p></span></p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>5</p>
+  </td>
+  <td style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'>1</p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<div class=MsoNormal align=center style='text-align:center'>
+
+<hr size=2 width="100%" align=center>
+
+</div>
+
+<h3><span class=SpellE>Prácticas</span></h3>
+
+<ul type=disc>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l2 level1 lfo8;tab-stops:list .5in'><a
+     href="http://www.dm.uba.ar/materias/analisis_2_M/2009/1/pract0.pdf"><span
+     class=SpellE>Práctica</span> 0</a>: <span class=SpellE>Repaso</span>.</li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l2 level1 lfo8;tab-stops:list .5in'><a
+     href="http://www.dm.uba.ar/materias/analisis_2_M/2009/1/pract1.pdf"><span
+     class=SpellE>Práctica</span> 1</a>: <span class=SpellE>Curvas</span>.</li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l2 level1 lfo8;tab-stops:list .5in'><a
+     href="http://www.dm.uba.ar/materias/analisis_2_M/2009/1/pract2.pdf"><span
+     class=SpellE>Práctica</span> 2</a>: <span class=SpellE>Integrales</span>
+     de <span class=SpellE>Superficie</span>.</li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l2 level1 lfo8;tab-stops:list .5in'><a
+     href="http://www.dm.uba.ar/materias/analisis_2_M/2009/1/pract3.pdf"><span
+     class=SpellE>Práctica</span> 3</a>: <span class=SpellE>Teorema</span> de
+     Green.</li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l2 level1 lfo8;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'><a
+     href="http://www.dm.uba.ar/materias/analisis_2_M/2009/1/pract4.pdf">Práctica
+     4:</a> Teoremas de <span class=SpellE>Stokes</span> y de Gauss.<o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l2 level1 lfo8;tab-stops:list .5in'><a
+     href="http://www.dm.uba.ar/materias/analisis_2_M/2009/1/pract5.pdf"><span
+     class=SpellE>Práctica</span> 5</a>: <span class=SpellE>Ecuaciones</span> <span
+     class=SpellE>Diferenciales</span>.</li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l2 level1 lfo8;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'><a
+     href="http://www.dm.uba.ar/materias/analisis_2_M/2009/1/pract6.pdf">Práctica
+     6</a>: Sistemas de 1er. Orden y Ecuaciones de 2do. </span><span
+     class=SpellE>Orden</span>.</li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l2 level1 lfo8;tab-stops:list .5in'><a
+     href="http://www.dm.uba.ar/materias/analisis_2_M/2009/1/pract7.pdf"><span
+     class=SpellE>Práctica</span> 7</a>: <span class=SpellE>Diagramas</span> de
+     <span class=SpellE>Fases</span>.</li>
+</ul>
+
+<p><span lang=ES-AR style='mso-ansi-language:ES-AR'>Estos archivos pueden verse
+e imprimirse usando </span><a
+href="http://www.adobe.com/products/acrobat/readstep2.html"><span class=SpellE><span
+lang=ES-AR style='mso-ansi-language:ES-AR'>Acrobat</span></span><span
+lang=ES-AR style='mso-ansi-language:ES-AR'> <span class=SpellE>Reader</span></span></a><span
+lang=ES-AR style='mso-ansi-language:ES-AR'>, </span><a
+href="http://www.foolabs.com/xpdf/"><span class=SpellE><span lang=ES-AR
+style='mso-ansi-language:ES-AR'>Xpdf</span></span></a><span lang=ES-AR
+style='mso-ansi-language:ES-AR'>, etc.<o:p></o:p></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'>
+
+<hr size=2 width="100%" align=center>
+
+</div>
+
+<h3><span class=SpellE>Fechas</span> de <span class=SpellE>Parciales</span> y
+Recuperatorios</h3>
+
+<ul type=disc>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l1 level1 lfo11;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>1er. Parcial: Sábado 9 de mayo a las 14 <span
+     class=SpellE>hs</span>. Aula Magna del <span class=SpellE>Pb</span>. I.<o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l1 level1 lfo11;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>2do. Parcial: Sábado 4 de julio a las 9 <span
+     class=SpellE>hs</span>. Aula Magna del <span class=SpellE>Pb</span>. I.<o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l1 level1 lfo11;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Rec. del 2do. Parcial: miércoles 5 de
+     agosto a las 13:00 <span class=SpellE>hs</span>, aulas 12 y 13 del <span
+     class=SpellE>Pb</span>. II.<o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l1 level1 lfo11;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Rec. del 1er. Parcial: 12 de agosto a las
+     13:00 <span class=SpellE>hs</span>, aula 8 del <span class=SpellE>Pb</span>
+     I.<o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l1 level1 lfo11;tab-stops:list .5in'><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Fecha especial de recuperación: 20 de
+     agosto a las 13:00 <span class=SpellE>hs</span>, aula 6 del <span
+     class=SpellE>Pb</span> I<o:p></o:p></span></li>
+</ul>
+
+<div class=MsoNormal align=center style='text-align:center'>
+
+<hr size=2 width="100%" align=center>
+
+</div>
+
+<h3><span class=SpellE>Importante</span></h3>
+
+<ul type=disc>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l4 level1 lfo14;tab-stops:list .5in'><strong><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Régimen de aprobación de los trabajos
+     prácticos</span></strong><span lang=ES-AR style='mso-ansi-language:ES-AR'>.
+     Para firmar los trabajos prácticos se deben aprobar dos exámenes
+     parciales, el primero a mediados del curso y el segundo al final. Habrá
+     dos fechas de recuperación una vez terminadas las clases regulares del
+     cuatrimestre, pudiendo el alumno solamente dar un examen por fecha. El
+     alumno que en las fechas regulares haya aprobado sólo uno de los dos
+     exámenes parciales, podrá usar ambas fechas de recuperación para dar el
+     mismo parcial. <o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l4 level1 lfo14;tab-stops:list .5in'><strong><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Inscripción</span></strong><span
+     lang=ES-AR style='mso-ansi-language:ES-AR'>. Para poder ser incluido en
+     las Actas de Trabajos Prácticos, en caso de aprobarlos, es necesario
+     haberse inscripto en la materia (a través del </span><a
+     href="http://www.inscripciones.fcen.uba.ar"><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Sistema de Inscripciones de la Facultad</span></a><span
+     lang=ES-AR style='mso-ansi-language:ES-AR'>) y haber completado la <b>encuesta
+     de evaluación docente</b>. <o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     mso-list:l4 level1 lfo14;tab-stops:list .5in'><strong><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>Normas de seguridad</span></strong><span
+     lang=ES-AR style='mso-ansi-language:ES-AR'>. Se recuerda que es
+     obligatoria la lectura de las </span><a
+     href="http://www.dm.uba.ar/varios/normseg.html"><span lang=ES-AR
+     style='mso-ansi-language:ES-AR'>normas de higiene y seguridad</span></a><span
+     lang=ES-AR style='mso-ansi-language:ES-AR'>.<o:p></o:p></span></li>
+</ul>
+
+<div class=MsoNormal align=center style='text-align:center'>
+
+<hr size=2 width="100%" align=center>
+
+</div>
+
+<p><span lang=ES-AR style='mso-ansi-language:ES-AR'>Última modificación: 20 de
+agosto de 2009, 20:00 hs.<o:p></o:p></span></p>
+
+<p class=MsoNormal align=right style='text-align:right'><a
+href="http://validator.w3.org/check?uri=referer"><span style='text-decoration:
+none;text-underline:none'><img border=0 width=88 height=31 id="_x0000_i1032"
+src=valid-html401.png alt="Valid HTML 4.01 Transitional"></span></a></p>
+
+</div>
+
+</body>
+
+</html>
